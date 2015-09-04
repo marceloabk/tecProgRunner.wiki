@@ -1,6 +1,6 @@
 #Style Sheet
 
-[entity naming](https://github.com/marceloabk/tecProgRunner/wiki/Style-Sheet#1-entity-naming)
+[entity naming](#1-entity-naming)
 ##1. Entity Naming
 
 Variables shall begin with a lower case letter.
