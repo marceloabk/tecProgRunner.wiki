@@ -1,6 +1,5 @@
 #Style Sheet
 
-[entity naming](#1-entity-naming)
 ##1. Entity Naming
 
 Variables shall begin with a lower case letter.
