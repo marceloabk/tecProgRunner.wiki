@@ -26,7 +26,7 @@ It is confusing when mixing languages for names. English is the preferred langua
 
 Braces shall follow this variation "K&R Bracing Style": 
 
-    -(instancetype)initWithSize:(CGSize)size{
+    -(instancetype) initWithSize:(CGSize)size{
         if(size.height > size.width){
             NSLog(@"height bigger than width");
         }else{
