@@ -61,9 +61,9 @@ This makes it easier to see all variables. It also avoids the problem of knowing
 
 ### Description of variables and methods shall be written this way to facilitate documentation
 
-/**
- Description of the method or variable
-*/
+    /**
+     Description of the method or variable
+    */
 
 ### Every function shall have a comment that describes its purpose.
 
