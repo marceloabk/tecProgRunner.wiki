@@ -56,8 +56,14 @@ This makes it easier to see all variables. It also avoids the problem of knowing
     // The comments will be spaced according to his line
 
     // Comments with multiple lines
-    // will be done with multiple bars
-    // so we can use shortcuts provided by xcode
+    // Will be done with multiple bars
+    // So we can use shortcuts provided by xcode
+
+### Comments with continuation shall be written this way
+
+    // Set the attributes...
+    // ... for the player
+    // ... for the enemy
 
 ### Description of variables and methods shall be written this way to facilitate documentation
 
