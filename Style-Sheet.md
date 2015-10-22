@@ -112,6 +112,7 @@ If a single property of a class is created:
 If a variable needs to be created in the .m use an underline:
 
     int _score;
+    SKSpriteNode *_sprite;
 
 Alloc and init examples
 
