@@ -72,23 +72,23 @@ This makes it easier to see all variables. It also avoids the problem of knowing
 
 Header style .h
 
-//
-//  NameOfTheClass.h
-//  TecprogRunner
-//
-//  Description
-//
-//  Copyright (c) 2015 Group 8 - Tecprog 2/2015. All rights reserved.
+    //
+    //  NameOfTheClass.h
+    //  TecprogRunner
+    //
+    //  Description
+    //
+    //  Copyright (c) 2015 Group 8 - Tecprog 2/2015. All rights reserved.
 
 Header style .m 
 
-//
-//  NameOfTheClass.m
-//  TecprogRunner
-//
-//  Description
-//
-//  Copyright (c) 2015 Group 8 - Tecprog 2/2015. All rights reserved.
+    //
+    //  NameOfTheClass.m
+    //  TecprogRunner
+    //
+    //  Description
+    //
+    //  Copyright (c) 2015 Group 8 - Tecprog 2/2015. All rights reserved.
 
 Import line example
 
