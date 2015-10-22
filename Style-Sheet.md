@@ -71,7 +71,7 @@ This makes it easier to see all variables. It also avoids the problem of knowing
      Description of the method or variable
     */
 
-### Every function shall have a comment that describes its purpose. Except when the function already have a description.
+### Every function shall have a comment that describes its purpose. Except when the function already have a description compatible with the purpose.
 
 
 ##4. Code examples
