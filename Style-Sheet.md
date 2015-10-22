@@ -41,13 +41,14 @@ Braces shall be indented by tab to the right of the starting position of the enc
 The code looks more consistent if all conditional and loop statements have braces.
 Even if there is only a single statement after the condition or loop statement today, there might be a need for more code in the future.
 
-###Declare each variable in a separate declaration.
+### Declare each variable in a separate declaration.
 
 This makes it easier to see all variables. It also avoids the problem of knowing which variables are pointers.
 
-###For declaring pointers and reference the "*" and "&" shall be surrounded by space on the left side.
+### For declaring pointers and reference the "*" and "&" shall be surrounded by space on the left side.
 
     char *aPointerWillBeSpacedLikeThis;
+
 ##3. Comments
 
 ### Comments shall be written in english and fallow the fallowing model
@@ -57,6 +58,12 @@ This makes it easier to see all variables. It also avoids the problem of knowing
     // Comments with multiple lines
     // will be done with multiple bars
     // so we can use shortcuts provided by xcode
+
+### Description of variables and methods shall be written this way to facilitate documentation
+
+/**
+ Description of the method or variable
+*/
 
 ### Every function shall have a comment that describes its purpose.
 
